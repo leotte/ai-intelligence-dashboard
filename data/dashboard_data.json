@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Daily AI Intelligence Dashboard",
     "subtitle": "14-Source Curated Executive Briefing across Enterprise & Higher Education",
-    "lastUpdated": "2026-12-08T00:47:05.491671+00:00",
+    "lastUpdated": "2026-12-08T22:37:50.438538+00:00",
     "targetRefreshTime": "Daily at 07:00 AM EDT",
     "sourcesTracked": 14,
     "archiveDaysRetained": 5,
@@ -129,12 +129,12 @@
         "id": "story-2026-12-08-02",
         "source": "Fortune — Eye on AI",
         "sector": "Business and enterprise",
-        "title": "A quantum CEO says AI gets 10,000 drug candidates down to 500, and his machines get them down to five",
-        "url": "https://fortune.com/2026/12/07/quantinuum-ceo-raj-hazra-quantum-computing-drug-discovery-jensen-huang-15-years-brainstorm-ai/",
+        "title": "Corporate America’s ‘JOMO’ moment on agents: ‘the joy of missing out’",
+        "url": "https://fortune.com/2026/12/08/jomo-ai-agents-fico-scott-zoldi-explainability-brainstorm-ai/",
         "accessType": "Web / RSS",
         "bullets": [
-          "At Fortune Brainstorm AI, Quantinuum CEO Raj Hazra, whose company went public in June, pitched quantum computing mainly as a drug-discovery business worth “billions” and didn’t get into last week’s encryption scare.",
-          "Also trending: Business leaders are grappling with an urgent question in this AI era: What kinds of people do we need to have in our company?."
+          "FICO’s Scott Zoldi says companies are entering a period of “JOMO” on AI agents, because few can explain what their AI decided.",
+          "Also trending: ‘We feel gaslit’: Why AI’s productivity pitch is falling flat with working women."
         ],
         "tags": [
           "AI",
@@ -147,12 +147,12 @@
         "id": "story-2026-12-08-03",
         "source": "Harvard Business Review — AI and Machine Learning",
         "sector": "Business and enterprise",
-        "title": "What Made Warren Buffett a Trusted Leader",
-        "url": "/2026/12/what-made-warren-buffett-a-trusted-leader",
+        "title": "Tax Authorities May Know More About Your Business Than You Think",
+        "url": "/sponsored/2026/12/tax-authorities-may-know-more-about-your-business-than-you-think",
         "accessType": "Web / Journal",
         "bullets": [
           "Latest updates from Harvard Business Review — AI and Machine Learning in Business and enterprise.",
-          "Also trending: Graduating AI Agents: The Data Access Question Every Leader Needs to Answer First."
+          "Also trending: From Functional Expert to Strategic Thinker."
         ],
         "tags": [
           "AI",
@@ -201,12 +201,12 @@
         "id": "story-2026-12-08-06",
         "source": "The Neuron",
         "sector": "Business and enterprise",
-        "title": "15 hours ago 😺 DeepMind turned 28,000 papers into code PLUS: NSA weighs AI code-breaking restrictions",
-        "url": "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
+        "title": "13 hours ago 😺 OpenAI wants your AI setup to travel PLUS: DoorDash breach hit 273M+ emails, and AI tools were used",
+        "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-1",
         "accessType": "Web / Newsletter",
         "bullets": [
           "Latest updates from The Neuron in Business and enterprise.",
-          "Also trending: Dec 06, 2026 😺 OpenAI Foundation funds nonprofit AI jobs PLUS: Amazon tightens AI toy rules and Apple picks a camera app that skips AI processing.."
+          "Also trending: Dec 07, 2026 😺 DeepMind turned 28,000 papers into code PLUS: NSA weighs AI code-breaking restrictions."
         ],
         "tags": [
           "AI",
@@ -219,12 +219,12 @@
         "id": "story-2026-12-08-07",
         "source": "TLDR AI",
         "sector": "Business and enterprise",
-        "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
-        "url": "https://tldr.tech/ai/2026-12-07",
+        "title": "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️",
+        "url": "https://tldr.tech/ai/2026-12-08",
         "accessType": "Web / Newsletter",
         "bullets": [
           "Latest updates from TLDR AI in Business and enterprise.",
-          "Also trending: Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯."
+          "Also trending: Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻."
         ],
         "tags": [
           "AI",
@@ -237,12 +237,12 @@
         "id": "story-2026-12-08-08",
         "source": "AlphaSignal AI",
         "sector": "Business and enterprise",
-        "title": "HikariDawn's CodecOPSD Slashes MiniMax-H3 Video Generation Costs by 8.4x",
-        "url": "https://alphasignal.ai/model/hikaridawn-s-codecopsd-slashes-minimax-h3-video-generation-costs-by-8-4x?utm_source=rss&utm_medium=feed",
+        "title": "Google's Gemini Turns Artist Styles Into Reusable Visual Shortcuts",
+        "url": "https://alphasignal.ai/news/google-s-gemini-turns-artist-styles-into-reusable-visual-shortcuts?utm_source=rss&utm_medium=feed",
         "accessType": "Web / Newsletter",
         "bullets": [
-          "A new LoRA on Hugging Face uses video codec pruning plus self-distillation to cut up to 70% of reference tokens in MiniMax-H3 Ref2VA with near-identical quality. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-          "Also trending: TAE-Bench Exposes How AI Agents Waste Calls Reaching the Right Answer."
+          "Gemini now ships with credited artist style packs you can summon with an @mention, plus a way to save and share your own visual presets. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+          "Also trending: Max Planck's CBM-Bench Reveals Why High Accuracy Hides Broken AI Explanations."
         ],
         "tags": [
           "AI",
@@ -315,12 +315,12 @@
         "id": "story-2026-12-08-12",
         "source": "Campus Technology",
         "sector": "Higher education",
-        "title": "Academic and Industry Researchers Join Forces to Advise on AI Security",
-        "url": "https://campustechnology.com/articles/2026/12/07/academic-and-industry-researchers-join-forces-to-advise-on-ai-security.aspx",
+        "title": "AI-Powered Penetration Testing Tool Becomes Cyber Attack Threat",
+        "url": "https://campustechnology.com/articles/2026/12/08/ai-powered-penetration-testing-tool-becomes-cyber-attack-threat.aspx",
         "accessType": "Web / RSS",
         "bullets": [
-          "One of the more consequential developments in artificial intelligence has come from a group of mathematicians and computer scientists who have spent much of their professional lives studying the mathematical foundations of digital security.",
-          "Also trending: Gartner: Cloud Spending Surges While Hybrid Database Strategies Persist."
+          "ARTEX, an AI-powered penetration testing tool, is quickly becoming a favorite among cybercriminals and state-sponsored hacking groups, prompting Microsoft and the FBI to warn organizations about the growing threat of autonomous cyber attacks.",
+          "Also trending: Research: Cyber Criminals Ramp Up Interest in AI-Powered Hacking Tools."
         ],
         "tags": [
           "AI",
@@ -333,12 +333,12 @@
         "id": "story-2026-12-08-13",
         "source": "Jisc — Artificial Intelligence Community",
         "sector": "Higher education",
-        "title": "Comparing the features of ChatGPT, Copilot, Claude, Gemini and Grok",
-        "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/07/comparing-the-features-of-chatgpt-copilot-claude-gemini-and-grok/",
+        "title": "AI Agent Harnesses: A brief explainer",
+        "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/08/ai-agent-harnesses-a-brief-explainer/",
         "accessType": "Web / Community",
         "bullets": [
-          "This is the second in a short series of posts, aimed at helping you understand how different AI tools compare. The first, “Flattering, friendly and not always right: is it the model or the tool?”, covered the models and how they behave in each tool. This one c...",
-          "Also trending: November 2026 round-up of interesting AI news and announcements."
+          "If you read a lot of AI articles you’ve probably noticed the word ‘Harness’ is starting to appear a fair bit. I’m guessing it’s going to be part of the mainstream discussion, like ‘prompting’ and ‘agent’ fairly soon. So I thought I’d do a quick explainer, noti...",
+          "Also trending: Comparing the features of ChatGPT, Copilot, Claude, Gemini and Grok."
         ],
         "tags": [
           "AI",
