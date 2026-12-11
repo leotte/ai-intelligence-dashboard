@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Daily AI Intelligence Dashboard",
     "subtitle": "14-Source Curated Executive Briefing across Enterprise & Higher Education",
-    "lastUpdated": "2026-12-10T01:44:34.059463+00:00",
+    "lastUpdated": "2026-12-11T04:45:30.261380+00:00",
     "targetRefreshTime": "Daily at 07:00 AM EDT",
     "sourcesTracked": 14,
     "archiveDaysRetained": 5,
@@ -97,8 +97,8 @@
     ]
   },
   "currentPull": {
-    "date": "2026-12-10",
-    "headline": "Daily AI Intelligence Briefing Across 14 Enterprise & Higher Ed Sources (2026-12-10)",
+    "date": "2026-12-11",
+    "headline": "Daily AI Intelligence Briefing Across 14 Enterprise & Higher Ed Sources (2026-12-11)",
     "executiveSummary": "Automated RSS/web feed pull across Business & Enterprise, Higher Education, and Cross-Sector sources. Set GEMINI_API_KEY in your environment or GitHub Secrets to enable AI-synthesized executive takeaways.",
     "metrics": {
       "sourcesReported": 14,
@@ -108,7 +108,7 @@
     },
     "stories": [
       {
-        "id": "story-2026-12-10-01",
+        "id": "story-2026-12-11-01",
         "source": "VentureBeat",
         "sector": "Business and enterprise",
         "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
@@ -126,15 +126,15 @@
         "importance": "High"
       },
       {
-        "id": "story-2026-12-10-02",
+        "id": "story-2026-12-11-02",
         "source": "Fortune — Eye on AI",
         "sector": "Business and enterprise",
-        "title": "‘Lack of candor’ cost Jensen Huang $189 million. Nvidia’s delayed filing shows he’s back at a $1 salary",
-        "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
+        "title": "Highlights from Fortune Brainstorm AI San Francisco",
+        "url": "https://fortune.com/2026/12/10/highlights-from-fortune-brainstorm-ai-san-francisco-2/",
         "accessType": "Web / RSS",
         "bullets": [
-          "Nvidia filed its quarterly report on the last day of an extension, admitting management failed to set “an appropriate tone at the top.”",
-          "Also trending: ‘I heard about it from them’: Kevin Warsh says Fed governors shrugged off Trump’s email and voted to hike."
+          "Cyber concerns were a major theme of the conference, but so too was AI's impact on knowledge work.",
+          "Also trending: ‘Living on borrowed time’: Microsoft president Brad Smith says an AI accident could hit critical infrastructure within 60 days."
         ],
         "tags": [
           "AI",
@@ -144,15 +144,15 @@
         "importance": "High"
       },
       {
-        "id": "story-2026-12-10-03",
+        "id": "story-2026-12-11-03",
         "source": "Harvard Business Review — AI and Machine Learning",
         "sector": "Business and enterprise",
-        "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
-        "url": "/2026/12/how-digital-public-infrastructure-is-reshaping-emerging-markets",
+        "title": "Why Aren’t Activist Investors Targeting Nvidia?",
+        "url": "/2026/12/why-arent-activist-investors-targeting-nvidia",
         "accessType": "Web / Journal",
         "bullets": [
           "Latest updates from Harvard Business Review — AI and Machine Learning in Business and enterprise.",
-          "Also trending: Is Your Sales Team Built for the AI Era?."
+          "Also trending: The Biggest Return on AI Will Come From People."
         ],
         "tags": [
           "AI",
@@ -162,7 +162,7 @@
         "importance": "High"
       },
       {
-        "id": "story-2026-12-10-04",
+        "id": "story-2026-12-11-04",
         "source": "MIT Sloan — AI at Work",
         "sector": "Business and enterprise",
         "title": "Latest updates from https://mitsloan.mit.edu/ideas-made-to-matter/topic/artificial-intelligence",
@@ -198,15 +198,15 @@
         "importance": "High"
       },
       {
-        "id": "story-2026-12-10-06",
+        "id": "story-2026-12-11-06",
         "source": "The Neuron",
         "sector": "Business and enterprise",
-        "title": "16 hours ago 😺 Microsoft wants AI limits in law PLUS: A grad student and Claude spot a possible dwarf planet",
-        "url": "https://www.theneurondaily.com/p/microsoft-wants-ai-limits-in-law",
+        "title": "18 hours ago 😺 OpenAI added a 24-hour ChatGPT timeout PLUS: 72% say AI is moving too fast, per Pew's new poll",
+        "url": "https://www.theneurondaily.com/p/openai-added-a-24-hour-chatgpt-timeout",
         "accessType": "Web / Newsletter",
         "bullets": [
           "Latest updates from The Neuron in Business and enterprise.",
-          "Also trending: Dec 08, 2026 😺 OpenAI wants your AI setup to travel PLUS: DoorDash breach hit 273M+ emails, and AI tools were used."
+          "Also trending: Dec 09, 2026 😺 Microsoft wants AI limits in law PLUS: A grad student and Claude spot a possible dwarf planet."
         ],
         "tags": [
           "AI",
@@ -216,15 +216,15 @@
         "importance": "High"
       },
       {
-        "id": "story-2026-12-10-07",
+        "id": "story-2026-12-11-07",
         "source": "TLDR AI",
         "sector": "Business and enterprise",
-        "title": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
-        "url": "https://tldr.tech/ai/2026-12-09",
+        "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+        "url": "https://tldr.tech/ai/2026-12-10",
         "accessType": "Web / Newsletter",
         "bullets": [
           "Latest updates from TLDR AI in Business and enterprise.",
-          "Also trending: Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️."
+          "Also trending: Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊."
         ],
         "tags": [
           "AI",
@@ -234,15 +234,15 @@
         "importance": "Medium"
       },
       {
-        "id": "story-2026-12-10-08",
+        "id": "story-2026-12-11-08",
         "source": "AlphaSignal AI",
         "sector": "Business and enterprise",
-        "title": "LookAtMyQuant Squeezes a 35B Model Into 14.7 GB Without Losing Accuracy",
-        "url": "https://alphasignal.ai/model/lookatmyquant-squeezes-a-35b-model-into-14-7-gb-without-losing-accuracy?utm_source=rss&utm_medium=feed",
+        "title": "MLX Community Brings Alibaba's Qwen4-35B to Mac at 109 Tokens per Second",
+        "url": "https://alphasignal.ai/model/mlx-community-brings-alibaba-s-qwen4-35b-to-mac-at-109-tokens-per-second?utm_source=rss&utm_medium=feed",
         "accessType": "Web / Newsletter",
         "bullets": [
-          "A post-training quantization compiler squeezes Qwen4-35B-A3B from 69GB down to a 14.7GB sweet spot, and a 3.5GB mobile split, with almost no accuracy loss. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-          "Also trending: OpenCode Lets Google AI Ultra Subscribers Run Gemini 4 Free in Terminal."
+          "The mlx-community six-bit build of Qwen4-35B-A3B keeps the multi-token prediction head, letting a 128GB M3 Max decode around 84 tokens per second. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+          "Also trending: Graph Models Beat LSTM by 26% Forecasting EV Charging Demand."
         ],
         "tags": [
           "AI",
@@ -312,7 +312,7 @@
         "importance": "Medium"
       },
       {
-        "id": "story-2026-12-10-12",
+        "id": "story-2026-12-11-12",
         "source": "Campus Technology",
         "sector": "Higher education",
         "title": "AI-Powered Penetration Testing Tool Becomes Cyber Attack Threat",
@@ -330,15 +330,15 @@
         "importance": "Medium"
       },
       {
-        "id": "story-2026-12-10-13",
+        "id": "story-2026-12-11-13",
         "source": "Jisc — Artificial Intelligence Community",
         "sector": "Higher education",
-        "title": "AI Agent Harnesses: A brief explainer",
-        "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/08/ai-agent-harnesses-a-brief-explainer/",
+        "title": "AI, employability and the changing graduate labour market: reflections from our December joint FE & HE community session",
+        "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/10/ai-employability-and-the-changing-graduate-labour-market-reflections-from-our-december-joint-fe-he-community-session/",
         "accessType": "Web / Community",
         "bullets": [
-          "If you read a lot of AI articles you’ve probably noticed the word ‘Harness’ is starting to appear a fair bit. I’m guessing it’s going to be part of the mainstream discussion, like ‘prompting’ and ‘agent’ fairly soon. So I thought I’d do a quick explainer, noti...",
-          "Also trending: Comparing the features of ChatGPT, Copilot, Claude, Gemini and Grok."
+          "The session began with a Lean Coffee discussion, where members shared their experiences and changing perspectives on AI. We were then joined by Jisc’s labour market expert Charlie Ball, who explored the emerging evidence about AI’s impact on graduate employmen...",
+          "Also trending: AI Agent Harnesses: A brief explainer."
         ],
         "tags": [
           "AI",
@@ -348,7 +348,7 @@
         "importance": "Medium"
       },
       {
-        "id": "story-2026-12-10-14",
+        "id": "story-2026-12-11-14",
         "source": "One Useful Thing",
         "sector": "Cross-sector",
         "title": "https://www.oneusefulthing.org/p/the-organizational-ai-gap https://www.oneusefulthing.org/p/the-organizational-ai-gap Mon, 30 Nov 2026 22:03:20 GMT I keep hearing the same story when I speak to execut",
@@ -368,6 +368,277 @@
     ]
   },
   "archive": [
+    {
+      "date": "2026-12-10",
+      "headline": "Daily AI Intelligence Briefing Across 14 Enterprise & Higher Ed Sources (2026-12-10)",
+      "executiveSummary": "Automated RSS/web feed pull across Business & Enterprise, Higher Education, and Cross-Sector sources. Set GEMINI_API_KEY in your environment or GitHub Secrets to enable AI-synthesized executive takeaways.",
+      "metrics": {
+        "sourcesReported": 14,
+        "totalStories": 14,
+        "highImpactCount": 8,
+        "primarySector": "Enterprise & Higher Education AI"
+      },
+      "stories": [
+        {
+          "id": "story-2026-12-10-01",
+          "source": "VentureBeat",
+          "sector": "Business and enterprise",
+          "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
+          "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
+          "accessType": "Web / RSS",
+          "bullets": [
+            "Presented by Gravitee Read more",
+            "Also trending: When agents act on their own, governance has to live in the data layer."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-12-10-02",
+          "source": "Fortune — Eye on AI",
+          "sector": "Business and enterprise",
+          "title": "‘Lack of candor’ cost Jensen Huang $189 million. Nvidia’s delayed filing shows he’s back at a $1 salary",
+          "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
+          "accessType": "Web / RSS",
+          "bullets": [
+            "Nvidia filed its quarterly report on the last day of an extension, admitting management failed to set “an appropriate tone at the top.”",
+            "Also trending: ‘I heard about it from them’: Kevin Warsh says Fed governors shrugged off Trump’s email and voted to hike."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-12-10-03",
+          "source": "Harvard Business Review — AI and Machine Learning",
+          "sector": "Business and enterprise",
+          "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
+          "url": "/2026/12/how-digital-public-infrastructure-is-reshaping-emerging-markets",
+          "accessType": "Web / Journal",
+          "bullets": [
+            "Latest updates from Harvard Business Review — AI and Machine Learning in Business and enterprise.",
+            "Also trending: Is Your Sales Team Built for the AI Era?."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-12-10-04",
+          "source": "MIT Sloan — AI at Work",
+          "sector": "Business and enterprise",
+          "title": "Latest updates from https://mitsloan.mit.edu/ideas-made-to-matter/topic/artificial-intelligence",
+          "url": "https://mitsloan.mit.edu/ideas-made-to-matter/topic/artificial-intelligence",
+          "accessType": "Web / RSS",
+          "bullets": [
+            "MIT Sloan Management Review https://sloanreview.mit.edu The New Business of Innovation Tue, 01 Dec 2026 18:51:48 +0000 en-US hourly 1 https://wordpress.org/?v=7.1.5",
+            "Source coverage tracked via Web / RSS (Business and enterprise)."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-11-19-05",
+          "source": "The Batch",
+          "sector": "Business and enterprise",
+          "title": "Tabular Foundation Models for Data Science Agents",
+          "url": "https://bit.ly/4BM6ysf",
+          "accessType": "Web / Newsletter",
+          "bullets": [
+            "Latest updates from The Batch in Business and enterprise.",
+            "Source coverage tracked via Web / Newsletter (Business and enterprise)."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-12-10-06",
+          "source": "The Neuron",
+          "sector": "Business and enterprise",
+          "title": "16 hours ago 😺 Microsoft wants AI limits in law PLUS: A grad student and Claude spot a possible dwarf planet",
+          "url": "https://www.theneurondaily.com/p/microsoft-wants-ai-limits-in-law",
+          "accessType": "Web / Newsletter",
+          "bullets": [
+            "Latest updates from The Neuron in Business and enterprise.",
+            "Also trending: Dec 08, 2026 😺 OpenAI wants your AI setup to travel PLUS: DoorDash breach hit 273M+ emails, and AI tools were used."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-12-10-07",
+          "source": "TLDR AI",
+          "sector": "Business and enterprise",
+          "title": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
+          "url": "https://tldr.tech/ai/2026-12-09",
+          "accessType": "Web / Newsletter",
+          "bullets": [
+            "Latest updates from TLDR AI in Business and enterprise.",
+            "Also trending: Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "Medium"
+        },
+        {
+          "id": "story-2026-12-10-08",
+          "source": "AlphaSignal AI",
+          "sector": "Business and enterprise",
+          "title": "LookAtMyQuant Squeezes a 35B Model Into 14.7 GB Without Losing Accuracy",
+          "url": "https://alphasignal.ai/model/lookatmyquant-squeezes-a-35b-model-into-14-7-gb-without-losing-accuracy?utm_source=rss&utm_medium=feed",
+          "accessType": "Web / Newsletter",
+          "bullets": [
+            "A post-training quantization compiler squeezes Qwen4-35B-A3B from 69GB down to a 14.7GB sweet spot, and a 3.5GB mobile split, with almost no accuracy loss. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+            "Also trending: OpenCode Lets Google AI Ultra Subscribers Run Gemini 4 Free in Terminal."
+          ],
+          "tags": [
+            "AI",
+            "Business"
+          ],
+          "readTime": "3 min",
+          "importance": "Medium"
+        },
+        {
+          "id": "story-2026-10-13-09",
+          "source": "The Chronicle — Jagged Intelligence",
+          "sector": "Higher education",
+          "title": "Over 60% of R1 Faculty Now Utilize AI in Federal Grant Proposal Drafting",
+          "url": "https://www.chronicle.com/newsletter/jagged-intelligence",
+          "accessType": "Web / Newsletter",
+          "bullets": [
+            "Cohort data from major research universities reveals that over 60% of tenure-track faculty regularly use AI tools to draft literature reviews and preliminary NSF/NIH grant sections.",
+            "Despite near-universal adoption across STEM disciplines, campus institutional policies remain fragmented, creating ambiguity around disclosure and scientific attribution."
+          ],
+          "tags": [
+            "Chronicle",
+            "FacultyResearch",
+            "GrantWriting",
+            "ResearchIntegrity"
+          ],
+          "readTime": "4 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-10-13-10",
+          "source": "EDUCAUSE Review",
+          "sector": "Higher education",
+          "title": "2026 EDUCAUSE Top 10: Cultivating the 'Human Edge of AI' Across Campus",
+          "url": "https://er.educause.edu/topics/emerging-technologies/artificial-intelligence",
+          "accessType": "Web / Journal",
+          "bullets": [
+            "The annual EDUCAUSE leadership agenda emphasizes that artificial intelligence is not a standalone solution for higher education's structural challenges.",
+            "CIOs are urged to empower students and faculty to engage critically with automated systems, reinforcing human empathy, debate, and ethical reflection as core institutional priorities."
+          ],
+          "tags": [
+            "EDUCAUSE",
+            "Top10ITIssues",
+            "HumanEdge",
+            "AcademicLeadership"
+          ],
+          "readTime": "5 min",
+          "importance": "High"
+        },
+        {
+          "id": "story-2026-10-13-11",
+          "source": "Inside Higher Ed — Artificial Intelligence",
+          "sector": "Higher education",
+          "title": "Campus AI Rollouts Outpace Institutional Protections for Student Privacy",
+          "url": "https://www.insidehighered.com/tags/artificial-intelligence",
+          "accessType": "Web / Journal",
+          "bullets": [
+            "A new higher education policy report warns that universities are rapidly deploying conversational intake bots for admissions and financial aid without adequate data privacy firewalls.",
+            "Advocates call for mandatory third-party audits of academic chatbots to ensure sensitive student financial disclosures are not retained by commercial AI vendors."
+          ],
+          "tags": [
+            "StudentPrivacy",
+            "ChatbotGovernance",
+            "AdmissionsTech",
+            "HigherEdPolicy"
+          ],
+          "readTime": "4 min",
+          "importance": "Medium"
+        },
+        {
+          "id": "story-2026-12-10-12",
+          "source": "Campus Technology",
+          "sector": "Higher education",
+          "title": "AI-Powered Penetration Testing Tool Becomes Cyber Attack Threat",
+          "url": "https://campustechnology.com/articles/2026/12/08/ai-powered-penetration-testing-tool-becomes-cyber-attack-threat.aspx",
+          "accessType": "Web / RSS",
+          "bullets": [
+            "ARTEX, an AI-powered penetration testing tool, is quickly becoming a favorite among cybercriminals and state-sponsored hacking groups, prompting Microsoft and the FBI to warn organizations about the growing threat of autonomous cyber attacks.",
+            "Also trending: Research: Cyber Criminals Ramp Up Interest in AI-Powered Hacking Tools."
+          ],
+          "tags": [
+            "AI",
+            "Higher"
+          ],
+          "readTime": "3 min",
+          "importance": "Medium"
+        },
+        {
+          "id": "story-2026-12-10-13",
+          "source": "Jisc — Artificial Intelligence Community",
+          "sector": "Higher education",
+          "title": "AI Agent Harnesses: A brief explainer",
+          "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/08/ai-agent-harnesses-a-brief-explainer/",
+          "accessType": "Web / Community",
+          "bullets": [
+            "If you read a lot of AI articles you’ve probably noticed the word ‘Harness’ is starting to appear a fair bit. I’m guessing it’s going to be part of the mainstream discussion, like ‘prompting’ and ‘agent’ fairly soon. So I thought I’d do a quick explainer, noti...",
+            "Also trending: Comparing the features of ChatGPT, Copilot, Claude, Gemini and Grok."
+          ],
+          "tags": [
+            "AI",
+            "Higher"
+          ],
+          "readTime": "3 min",
+          "importance": "Medium"
+        },
+        {
+          "id": "story-2026-12-10-14",
+          "source": "One Useful Thing",
+          "sector": "Cross-sector",
+          "title": "https://www.oneusefulthing.org/p/the-organizational-ai-gap https://www.oneusefulthing.org/p/the-organizational-ai-gap Mon, 30 Nov 2026 22:03:20 GMT I keep hearing the same story when I speak to execut",
+          "url": "https://www.oneusefulthing.org/feed",
+          "accessType": "Substack / RSS",
+          "bullets": [
+            "Latest updates from One Useful Thing in Cross-sector.",
+            "Also trending: Get my new book, Co-Existence."
+          ],
+          "tags": [
+            "AI",
+            "Cross-sector"
+          ],
+          "readTime": "3 min",
+          "importance": "Medium"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "headline": "Daily AI Intelligence Briefing Across 14 Enterprise & Higher Ed Sources (2026-12-08)",
@@ -1434,277 +1705,6 @@
         },
         {
           "id": "story-2026-12-04-14",
-          "source": "One Useful Thing",
-          "sector": "Cross-sector",
-          "title": "https://www.oneusefulthing.org/p/the-organizational-ai-gap https://www.oneusefulthing.org/p/the-organizational-ai-gap Mon, 30 Nov 2026 22:03:20 GMT I keep hearing the same story when I speak to execut",
-          "url": "https://www.oneusefulthing.org/feed",
-          "accessType": "Substack / RSS",
-          "bullets": [
-            "Latest updates from One Useful Thing in Cross-sector.",
-            "Also trending: Get my new book, Co-Existence."
-          ],
-          "tags": [
-            "AI",
-            "Cross-sector"
-          ],
-          "readTime": "3 min",
-          "importance": "Medium"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "headline": "Daily AI Intelligence Briefing Across 14 Enterprise & Higher Ed Sources (2026-12-03)",
-      "executiveSummary": "Automated RSS/web feed pull across Business & Enterprise, Higher Education, and Cross-Sector sources. Set GEMINI_API_KEY in your environment or GitHub Secrets to enable AI-synthesized executive takeaways.",
-      "metrics": {
-        "sourcesReported": 14,
-        "totalStories": 14,
-        "highImpactCount": 8,
-        "primarySector": "Enterprise & Higher Education AI"
-      },
-      "stories": [
-        {
-          "id": "story-2026-12-03-01",
-          "source": "VentureBeat",
-          "sector": "Business and enterprise",
-          "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-          "url": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
-          "accessType": "Web / RSS",
-          "bullets": [
-            "Presented by Gravitee Read more",
-            "Also trending: When agents act on their own, governance has to live in the data layer."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-12-03-02",
-          "source": "Fortune — Eye on AI",
-          "sector": "Business and enterprise",
-          "title": "Verizon Connect: Our data shows work trucks making up to 5% fewer stops. That’s a good sign",
-          "url": "https://fortune.com/2026/12/03/blue-collar-productivity-fleet-data-ai-verizon-connect-peter-mitchell/",
-          "accessType": "Web / RSS",
-          "bullets": [
-            "Motion has always been mistaken for money.",
-            "Also trending: After Anthropic, AI’s low-calorie growth is over."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-12-03-03",
-          "source": "Harvard Business Review — AI and Machine Learning",
-          "sector": "Business and enterprise",
-          "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
-          "url": "/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era",
-          "accessType": "Web / Journal",
-          "bullets": [
-            "Latest updates from Harvard Business Review — AI and Machine Learning in Business and enterprise.",
-            "Also trending: Can Nvidia’s Board Govern Jensen Huang?."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-12-03-04",
-          "source": "MIT Sloan — AI at Work",
-          "sector": "Business and enterprise",
-          "title": "Latest updates from https://mitsloan.mit.edu/ideas-made-to-matter/topic/artificial-intelligence",
-          "url": "https://mitsloan.mit.edu/ideas-made-to-matter/topic/artificial-intelligence",
-          "accessType": "Web / RSS",
-          "bullets": [
-            "MIT Sloan Management Review https://sloanreview.mit.edu The New Business of Innovation Tue, 01 Dec 2026 18:51:48 +0000 en-US hourly 1 https://wordpress.org/?v=7.1.5",
-            "Source coverage tracked via Web / RSS (Business and enterprise)."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-11-19-05",
-          "source": "The Batch",
-          "sector": "Business and enterprise",
-          "title": "Tabular Foundation Models for Data Science Agents",
-          "url": "https://bit.ly/4BM6ysf",
-          "accessType": "Web / Newsletter",
-          "bullets": [
-            "Latest updates from The Batch in Business and enterprise.",
-            "Source coverage tracked via Web / Newsletter (Business and enterprise)."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-12-03-06",
-          "source": "The Neuron",
-          "sector": "Business and enterprise",
-          "title": "4 hours ago 😺 8 tech giants want new encryption PLUS: Instagram targets reach of unlabeled AI photos",
-          "url": "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
-          "accessType": "Web / Newsletter",
-          "bullets": [
-            "Latest updates from The Neuron in Business and enterprise.",
-            "Also trending: Dec 02, 2026 😺 Google's free AI predicts cell reactions PLUS: Meta's $299 AI keychain and Huang's House interview."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-12-03-07",
-          "source": "TLDR AI",
-          "sector": "Business and enterprise",
-          "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
-          "url": "https://tldr.tech/ai/2026-12-02",
-          "accessType": "Web / Newsletter",
-          "bullets": [
-            "Latest updates from TLDR AI in Business and enterprise.",
-            "Also trending: OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "Medium"
-        },
-        {
-          "id": "story-2026-12-03-08",
-          "source": "AlphaSignal AI",
-          "sector": "Business and enterprise",
-          "title": "timm's EfficientNetV2 Hits 84.8% Accuracy and 830K Downloads",
-          "url": "https://alphasignal.ai/model/timm-s-efficientnetv2-hits-84-8-accuracy-and-830k-downloads?utm_source=rss&utm_medium=feed",
-          "accessType": "Web / Newsletter",
-          "bullets": [
-            "A compact 53M-parameter EfficientNetV2 variant trained with adaptive gradient clipping continues to dominate ImageNet classification downloads on Hugging Face. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-            "Also trending: Respan Gateway Unifies OpenAI, Anthropic and Gemini Behind one Rust Proxy."
-          ],
-          "tags": [
-            "AI",
-            "Business"
-          ],
-          "readTime": "3 min",
-          "importance": "Medium"
-        },
-        {
-          "id": "story-2026-10-13-09",
-          "source": "The Chronicle — Jagged Intelligence",
-          "sector": "Higher education",
-          "title": "Over 60% of R1 Faculty Now Utilize AI in Federal Grant Proposal Drafting",
-          "url": "https://www.chronicle.com/newsletter/jagged-intelligence",
-          "accessType": "Web / Newsletter",
-          "bullets": [
-            "Cohort data from major research universities reveals that over 60% of tenure-track faculty regularly use AI tools to draft literature reviews and preliminary NSF/NIH grant sections.",
-            "Despite near-universal adoption across STEM disciplines, campus institutional policies remain fragmented, creating ambiguity around disclosure and scientific attribution."
-          ],
-          "tags": [
-            "Chronicle",
-            "FacultyResearch",
-            "GrantWriting",
-            "ResearchIntegrity"
-          ],
-          "readTime": "4 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-10-13-10",
-          "source": "EDUCAUSE Review",
-          "sector": "Higher education",
-          "title": "2026 EDUCAUSE Top 10: Cultivating the 'Human Edge of AI' Across Campus",
-          "url": "https://er.educause.edu/topics/emerging-technologies/artificial-intelligence",
-          "accessType": "Web / Journal",
-          "bullets": [
-            "The annual EDUCAUSE leadership agenda emphasizes that artificial intelligence is not a standalone solution for higher education's structural challenges.",
-            "CIOs are urged to empower students and faculty to engage critically with automated systems, reinforcing human empathy, debate, and ethical reflection as core institutional priorities."
-          ],
-          "tags": [
-            "EDUCAUSE",
-            "Top10ITIssues",
-            "HumanEdge",
-            "AcademicLeadership"
-          ],
-          "readTime": "5 min",
-          "importance": "High"
-        },
-        {
-          "id": "story-2026-10-13-11",
-          "source": "Inside Higher Ed — Artificial Intelligence",
-          "sector": "Higher education",
-          "title": "Campus AI Rollouts Outpace Institutional Protections for Student Privacy",
-          "url": "https://www.insidehighered.com/tags/artificial-intelligence",
-          "accessType": "Web / Journal",
-          "bullets": [
-            "A new higher education policy report warns that universities are rapidly deploying conversational intake bots for admissions and financial aid without adequate data privacy firewalls.",
-            "Advocates call for mandatory third-party audits of academic chatbots to ensure sensitive student financial disclosures are not retained by commercial AI vendors."
-          ],
-          "tags": [
-            "StudentPrivacy",
-            "ChatbotGovernance",
-            "AdmissionsTech",
-            "HigherEdPolicy"
-          ],
-          "readTime": "4 min",
-          "importance": "Medium"
-        },
-        {
-          "id": "story-2026-12-03-12",
-          "source": "Campus Technology",
-          "sector": "Higher education",
-          "title": "Claude Meetings Brings AI Tools into Video Calls",
-          "url": "https://campustechnology.com/articles/2026/12/01/claude-meetings-brings-ai-tools-into-video-calls.aspx",
-          "accessType": "Web / RSS",
-          "bullets": [
-            "Anthropic’s Claude Meetings beta brings AI assistance into Google Meet, allowing users to consult connected tools and create shared documents during conversations.",
-            "Also trending: Call for Opinions: 2027 Predictions for Higher Ed IT."
-          ],
-          "tags": [
-            "AI",
-            "Higher"
-          ],
-          "readTime": "3 min",
-          "importance": "Medium"
-        },
-        {
-          "id": "story-2026-12-03-13",
-          "source": "Jisc — Artificial Intelligence Community",
-          "sector": "Higher education",
-          "title": "https://nationalcentreforai.jiscinvolve.org/wp/ AI in universities and colleges Thu, 03 Dec 2026 11:30:38 +0000 en-GB hourly 1 https://wordpress.org/?v=7.1.4 https://nationalcentreforai.jiscinvolve.or",
-          "url": "https://nationalcentreforai.jiscinvolve.org/wp/feed/",
-          "accessType": "Web / Community",
-          "bullets": [
-            "Latest updates from Jisc — Artificial Intelligence Community in Higher education.",
-            "Also trending: WEEKEND READING: Who should decide what AI does in the lecture hall?."
-          ],
-          "tags": [
-            "AI",
-            "Higher"
-          ],
-          "readTime": "3 min",
-          "importance": "Medium"
-        },
-        {
-          "id": "story-2026-12-03-14",
           "source": "One Useful Thing",
           "sector": "Cross-sector",
           "title": "https://www.oneusefulthing.org/p/the-organizational-ai-gap https://www.oneusefulthing.org/p/the-organizational-ai-gap Mon, 30 Nov 2026 22:03:20 GMT I keep hearing the same story when I speak to execut",
