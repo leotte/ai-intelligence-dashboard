@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Daily AI Intelligence Dashboard",
     "subtitle": "14-Source Curated Executive Briefing across Enterprise & Higher Education",
-    "lastUpdated": "2026-12-16T05:13:14.594200+00:00",
+    "lastUpdated": "2026-12-16T20:25:16.542158+00:00",
     "targetRefreshTime": "Daily at 07:00 AM EDT",
     "sourcesTracked": 14,
     "archiveDaysRetained": 5,
@@ -129,12 +129,12 @@
         "id": "story-2026-12-16-02",
         "source": "Fortune — Eye on AI",
         "sector": "Business and enterprise",
-        "title": "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AI",
-        "url": "https://fortune.com/2026/12/15/asia-physical-ai-boom-chatbots/",
+        "title": "Digital money brings digital ID checks. Discord’s 70,000 leaked IDs and Britain’s U-turn show the risk",
+        "url": "https://fortune.com/2026/12/16/digital-id-stablecoin-trump-usd1-discord-uk-trust/",
         "accessType": "Web / RSS",
         "bullets": [
-          "The U.S. dominated the chatbot era, but Asia’s factories—and the real-world data they generate—could let the region win physical AI.",
-          "Also trending: ‘It’s a dishwasher’: Google economists study 60 million chats and find all the ways people use AI to do their chores."
+          "UFC fighters got bonuses in a Trump-family stablecoin on the White House lawn. Meanwhile Discord and Britain learned how little the public trusts digital ID.",
+          "Also trending: ‘Out of touch’: Angel built a studio for fans Hollywood overlooked. ‘Zero A.D.’ just made it No. 1.."
         ],
         "tags": [
           "AI",
@@ -147,12 +147,12 @@
         "id": "story-2026-12-16-03",
         "source": "Harvard Business Review — AI and Machine Learning",
         "sector": "Business and enterprise",
-        "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
-        "url": "/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem",
+        "title": "Research: Feedback Can Backfire When It’s Too Specific",
+        "url": "/2026/12/research-feedback-can-backfire-when-its-too-specific",
         "accessType": "Web / Journal",
         "bullets": [
           "Latest updates from Harvard Business Review — AI and Machine Learning in Business and enterprise.",
-          "Also trending: Buried in “Time Confetti”."
+          "Also trending: Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.."
         ],
         "tags": [
           "AI",
@@ -201,12 +201,12 @@
         "id": "story-2026-12-16-06",
         "source": "The Neuron",
         "sector": "Business and enterprise",
-        "title": "19 hours ago 😺 OpenAI's new Skydive runs your Mac PLUS: AI-led hacks, Perplexity at $35B, and Meta's book plan",
-        "url": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac",
+        "title": "10 hours ago 😺 Anthropic has 43,000 AI agents at work PLUS: Nvidia pauses China chip shipments, OpenAI proposes new AI regulators, and Claude Code adds voice chat.",
+        "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
         "accessType": "Web / Newsletter",
         "bullets": [
           "Latest updates from The Neuron in Business and enterprise.",
-          "Also trending: Dec 14, 2026 😺 Claude users want safer AI PLUS: Decoy games slowed AI hackers. Amodei wants a brake.."
+          "Also trending: Dec 15, 2026 😺 OpenAI's new Skydive runs your Mac PLUS: AI-led hacks, Perplexity at $35B, and Meta's book plan."
         ],
         "tags": [
           "AI",
@@ -219,12 +219,12 @@
         "id": "story-2026-12-16-07",
         "source": "TLDR AI",
         "sector": "Business and enterprise",
-        "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-        "url": "https://tldr.tech/ai/2026-12-15",
+        "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+        "url": "https://tldr.tech/ai/2026-12-16",
         "accessType": "Web / Newsletter",
         "bullets": [
           "Latest updates from TLDR AI in Business and enterprise.",
-          "Also trending: GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐."
+          "Also trending: OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡."
         ],
         "tags": [
           "AI",
@@ -237,12 +237,12 @@
         "id": "story-2026-12-16-08",
         "source": "AlphaSignal AI",
         "sector": "Business and enterprise",
-        "title": "Freefall Brings Open-Source Voice Mac Control to Challenge OpenAI's Skydive",
-        "url": "https://alphasignal.ai/repo/freefall-brings-open-source-voice-mac-control-to-challenge-openai-s-skydive?utm_source=rss&utm_medium=feed",
+        "title": "Google's Gemini Live Duplex 1 Tops Voice AI Charts With Full Duplex",
+        "url": "https://alphasignal.ai/news/google-s-gemini-live-duplex-1-tops-voice-ai-charts-with-full-duplex?utm_source=rss&utm_medium=feed",
         "accessType": "Web / Newsletter",
         "bullets": [
-          "Freefall is an MIT-licensed macOS voice and screen agent that mimics OpenAI Skydive but plugs into any model and your own API keys. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-          "Also trending: Prompt2Fly Lets Drones Pick Up Objects From Plain English Commands."
+          "Google's new Gemini Live Duplex 1 can see, hear, and talk simultaneously, while Gemini Live 1 upgrades production voice agents across 70+ languages. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+          "Also trending: Waraqa Beats Gemini at Arabic OCR With a 24 MB CPU Model."
         ],
         "tags": [
           "AI",
@@ -333,12 +333,12 @@
         "id": "story-2026-12-16-13",
         "source": "Jisc — Artificial Intelligence Community",
         "sector": "Higher education",
-        "title": "Practical Challenges and New Possibilities: AI in Professional Services Community December meeting",
-        "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/15/practical-challenges-and-new-possibilities-ai-in-professional-services-community-december-meeting/",
+        "title": "Custom Assistants for Marking and Feedback: Case Study from Colchester Institute",
+        "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/12/16/custom-assistants-for-marking-and-feedback-case-study-from-colchester-institute/",
         "accessType": "Web / Community",
         "bullets": [
-          "For our final AI in Professional Services community session of 2026, we explored some of the practical questions facing universities and colleges as they consider how AI might fit into their everyday operations. Our conversations touched on institutional AI, t...",
-          "Also trending: Making sense of the model menus in ChatGPT, Copilot, Claude, Gemini and Grok."
+          "About the pilot In 2025, Jisc launched the AI in Marking and Feedback Pilot, a year-long initiative bringing together colleges and universities to explore whether AI can meaningfully reduce marking and feedback workload in a way that is acceptable to staff, st...",
+          "Also trending: Practical Challenges and New Possibilities: AI in Professional Services Community December meeting."
         ],
         "tags": [
           "AI",
